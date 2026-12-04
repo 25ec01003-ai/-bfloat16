@@ -103,11 +103,4 @@ The top-level module connects the arithmetic unit to FPGA inputs and outputs.
 5. Run synthesis and implementation.
 6. Generate the bitstream and program the FPGA.
 
-## Applications
-- Floating-point arithmetic hardware.
-- Digital system design.
-- Computer architecture.
-- Hardware accelerators and arithmetic units.
 
-## Author
-Developed as a Verilog HDL digital design project.
