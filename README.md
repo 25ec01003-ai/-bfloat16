@@ -33,7 +33,7 @@ BFloat16 consists of 16 bits:
 
 ## Project Structure
 
-
+```text
 BFloat16-Adder-Subtractor/
 │
 ├── bfloat16.v
@@ -43,7 +43,7 @@ BFloat16-Adder-Subtractor/
 │   └── Top-level module for FPGA interfacing
 │
 └── README.md
-
+```
 
 ## Module Description
 
@@ -84,3 +84,30 @@ The top-level module connects the arithmetic unit to FPGA inputs and outputs.
 
 1. Extract the sign, exponent and mantissa fields from both operands.
 2. Compare exponents and align mantissas.
+3. Determine whether to add or subtract based on operand signs and operation selection.
+4. Perform mantissa arithmetic.
+5. Normalize the result and adjust the exponent.
+6. Handle special cases such as zero, infinity and NaN.
+7. Generate the final 16-bit BFloat16 result.
+
+## Tools Required
+- Verilog HDL
+- Xilinx Vivado Design Suite (for FPGA implementation)
+- FPGA development board (if implementing the top-level module physically)
+
+## How to Run
+1. Create a new RTL project in Vivado.
+2. Add `bfloat16.v` and `top_bfloat16.v` as design sources.
+3. Set `top_bfloat16` as the top module.
+4. Add the appropriate XDC constraints for your FPGA board.
+5. Run synthesis and implementation.
+6. Generate the bitstream and program the FPGA.
+
+## Applications
+- Floating-point arithmetic hardware.
+- Digital system design.
+- Computer architecture.
+- Hardware accelerators and arithmetic units.
+
+## Author
+Developed as a Verilog HDL digital design project.
